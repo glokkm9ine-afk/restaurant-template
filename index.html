@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="pageTitle">Loading...</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo" id="navLogo">...</a>
+            <ul class="nav-links" id="navLinks">
+                <!-- Populated by JS -->
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-badge" id="heroBadge"></span>
+            <h1 class="hero-title" id="heroTitle">...</h1>
+            <p class="hero-tagline" id="heroSubtitle">...</p>
+            <div class="hero-btns" id="heroBtns">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span id="heroScrollText">Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section class="about" id="about">
+        <div class="container about-container">
+            <div class="about-image">
+                <img id="aboutImage" src="" alt="">
+            </div>
+            <div class="about-content">
+                <span class="section-label" id="aboutBadge"></span>
+                <h2 id="aboutHeading">...</h2>
+                <div id="aboutParagraphs">
+                    <!-- Populated by JS -->
+                </div>
+                <div class="about-stats" id="aboutStats">
+                    <!-- Populated by JS -->
+                </div>
+                <div class="trust-badges" id="trustBadges">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== MENU SECTION ========== -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <span class="section-label" id="menuBadge"></span>
+            <h2 id="menuHeading">...</h2>
+            <div class="menu-tabs" id="menuTabs">
+                <!-- Populated by JS -->
+            </div>
+            <div class="menu-grid" id="menuGrid">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== GALLERY SECTION ========== -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <span class="section-label" id="galleryBadge"></span>
+            <h2 id="galleryHeading">...</h2>
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS SECTION ========== -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <span class="section-label" id="testimonialsBadge"></span>
+            <h2 id="testimonialsHeading">...</h2>
+            <div class="testimonials-grid" id="testimonialsGrid">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section class="contact" id="contact">
+        <div class="container contact-container">
+            <div class="contact-info">
+                <span class="section-label" id="contactBadge"></span>
+                <h2 id="contactHeading">...</h2>
+                <div id="contactItems">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+            <div class="contact-form-wrapper">
+                <h3 id="contactFormHeading">...</h3>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <input type="text" id="fieldName" required>
+                        <input type="email" id="fieldEmail" required>
+                    </div>
+                    <input type="tel" id="fieldPhone">
+                    <input type="date" id="fieldDate" required>
+                    <input type="time" id="fieldTime" required>
+                    <select id="fieldGuests" required>
+                        <option value="">Number of Guests</option>
+                        <option value="1">1 Guest</option>
+                        <option value="2">2 Guests</option>
+                        <option value="3">3 Guests</option>
+                        <option value="4">4 Guests</option>
+                        <option value="5">5 Guests</option>
+                        <option value="6">6+ Guests</option>
+                    </select>
+                    <textarea id="fieldMessage"></textarea>
+                    <button type="submit" class="btn btn-primary" id="contactSubmitBtn">Reserve Now</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <h3 id="footerBrand">...</h3>
+                <p id="footerDescription">...</p>
+                <div class="social-links" id="socialLinks">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul id="footerQuickLinks">
+                    <!-- Populated by JS -->
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h4 id="newsletterHeading">...</h4>
+                <p id="newsletterText">...</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" id="newsletterEmail" placeholder="">
+                    <button type="submit" id="newsletterSubmitBtn">...</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p id="footerCopyright">...</p>
+        </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
